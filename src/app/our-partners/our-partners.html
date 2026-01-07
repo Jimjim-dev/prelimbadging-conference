@@ -1,0 +1,30 @@
+<!-- Hero section - Put mountain/nature scene here -->
+<div class="hero" style="background-image: url('assets/images/hero-partners.jpg');">
+  <div class="hero-content">
+    <h1>Our Partners</h1>
+    <p>You can achieve a very impressive effect by using our animated navbar, which is transparent on start, and change the color after the scroll.</p>
+    <button class="btn">Become a Sponsor</button>
+  </div>
+</div>
+
+<div class="content-section">
+  <h2>Below are our Corporate Partners</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Company</th>
+        <th>Trademark</th>
+        <th>Sponsorship</th>
+        <th>Go to Website</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let partner of partners">
+        <td>{{ partner.company }}</td>
+        <td><img [src]="partner.trademark" [alt]="partner.company"></td>
+        <td>{{ partner.sponsorship }}</td>
+        <td><a [href]="partner.website" target="_blank">View website</a></td>
+      </tr>
+    </tbody>
+  </table>
+</div>

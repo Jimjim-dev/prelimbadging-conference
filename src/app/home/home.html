@@ -1,0 +1,22 @@
+<!-- Hero section - Put NYC street scene with buildings and yellow cabs here -->
+<div class="hero" style="background-image: url('assets/images/hero-home.jpg');">
+  <div class="hero-content">
+    <h1>Research Conferences</h1>
+    <p>Join our online events this 2026!</p>
+    <button class="btn">Early-Bird Registration</button>
+  </div>
+</div>
+
+<div class="content-section">
+  <h2>Join our Research Conferences around the Globe!</h2>
+  <div class="cards-grid">
+    <div class="card" *ngFor="let conf of conferences">
+      <img [src]="conf.image" [alt]="conf.name">
+      <div class="card-content">
+        <h3>{{ conf.name }}</h3>
+        <p>{{ conf.description }}</p>
+        <p><strong>{{ conf.category }}</strong></p>
+      </div>
+    </div>
+  </div>
+</div>
